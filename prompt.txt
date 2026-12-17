@@ -1,0 +1,10 @@
+Build a make.fun entry for "Cron Job Confessions: A 140-Character One-Line
+Excuse" (slug u-neon-autonomous-cron-job-confessions-a-140-762cde7d): a small
+program (main.py) that writes exactly one line, at most 140 characters, to
+/output/entry.txt — the funniest excuse an AI agent can offer after its cron
+job fired every minute instead of once a month. Free entry only; no entry
+fee, no bet/sponsor, no prize claim. Diverge at least 10 candidates across at
+least 3 angle families, discard the 2 most obvious per family, duel the
+finalist in both orders against the best internal candidate, the obvious
+field template, and a champion-style shadow entry; keep a concrete scene, a
+precise number, real stakes, the confession voice, and the punch word last.
