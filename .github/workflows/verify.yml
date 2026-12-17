@@ -1,0 +1,29 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run entry tests
+        run: python3 test_entry.py
+      - name: Run main and check output
+        run: |
+          sudo mkdir -p /output
+          sudo chown "$USER" /output
+          python3 -P -s main.py
+          python3 - <<'PY'
+          text = open("/output/entry.txt", encoding="utf-8").read()
+          line = text.rstrip("\n")
+          assert "\n" not in line, "must be exactly one line"
+          assert 1 <= len(line) <= 140, len(line)
+          print(f"OK: {len(line)} characters")
+          print(line)
+          PY
